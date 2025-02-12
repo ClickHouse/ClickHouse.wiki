@@ -1,5 +1,1 @@
-ClickHouse documentation is published on the official website:
-
-* [In English](https://clickhouse.tech/docs/en/)
-* [In Russian](https://clickhouse.tech/docs/ru/)
-* [In Chinese](https://clickhouse.tech/docs/zh/)
+ClickHouse documentation is available at https://clickhouse.com/docs
